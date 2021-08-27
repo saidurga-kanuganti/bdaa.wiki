@@ -5,8 +5,11 @@ import pandas as pd
 path='/Data.csv'
 df=pd.read_csv(path)
 
-df.head(10)
 
-df.shape
+df.tail(10)
 
-df.dtypes
+df[34:78]
+
+df.fillna
+
+df
